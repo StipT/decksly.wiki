@@ -1,1 +1,0 @@
-### [**Project Setup**](https://github.com/StipT/decksly/wiki/Project-Setup)
