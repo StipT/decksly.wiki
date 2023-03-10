@@ -1,5 +1,3 @@
-# Initial Setup
-
 ## Code Generation
 This project utilizes code generation. 
 
